@@ -1,14 +1,30 @@
 {
-  "latest": "6.6",
-  "released": "2026-11-23",
-  "page": "https://github.com/JamalOruim/jg-yt-enhancer-releases/releases/tag/v6.6",
+  "latest": "6.7",
+  "released": "2026-12-14",
+  "page": "https://github.com/JamalOruim/jg-yt-enhancer-releases/releases/tag/v6.7",
   "zip": {
-    "url": "https://github.com/JamalOruim/jg-yt-enhancer-releases/releases/download/v6.6/JG-YouTube-Enhancer-v6.6.zip",
-    "sha256": "b977140107aa0652d914a4619e81691012c00b8a30a2d6c2315837b569e85fd8",
-    "size": 1594007,
-    "name": "JG-YouTube-Enhancer-v6.6.zip"
+    "url": "https://github.com/JamalOruim/jg-yt-enhancer-releases/releases/download/v6.7/JG-YouTube-Enhancer-v6.7.zip",
+    "sha256": "76d5a0d4908b76b39373e025192f01c00cea1161d0794de859c2e05f91442ed6",
+    "size": 1595320,
+    "name": "JG-YouTube-Enhancer-v6.7.zip"
   },
   "changelog": [
+    {
+      "version": "6.7",
+      "date": "2026-12-14",
+      "title": "Host nativo mais confiável",
+      "added": [
+        "Aba Baixar: botão para desinstalar o host nativo direto pelo painel"
+      ],
+      "changed": [
+        "O instalar_host.bat registra o host com o caminho exato do Python (não depende mais do PATH)",
+        "Quando o host está registrado mas não abre, o painel explica o motivo e como resolver"
+      ],
+      "removed": [],
+      "fixed": [
+        "\"Error when communicating with the native messaging host\" em PCs onde o \"python\" do PATH é o atalho da Microsoft Store"
+      ]
+    },
     {
       "version": "6.6",
       "date": "2026-11-23",

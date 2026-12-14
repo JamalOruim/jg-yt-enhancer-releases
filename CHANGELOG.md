@@ -1,5 +1,17 @@
 # Histórico de versões
 
+## v6.7 — Host nativo mais confiável (2026-12-14)
+
+**Novo**
+- Aba Baixar: botão para desinstalar o host nativo direto pelo painel
+
+**Alterado**
+- O instalar_host.bat registra o host com o caminho exato do Python (não depende mais do PATH)
+- Quando o host está registrado mas não abre, o painel explica o motivo e como resolver
+
+**Corrigido**
+- "Error when communicating with the native messaging host" em PCs onde o "python" do PATH é o atalho da Microsoft Store
+
 ## v6.6 — Solucionador JS sem complicação (2026-11-23)
 
 **Novo**

@@ -1,14 +1,25 @@
 {
-  "latest": "6.7",
+  "latest": "6.8",
   "released": "2026-12-14",
-  "page": "https://github.com/JamalOruim/jg-yt-enhancer-releases/releases/tag/v6.7",
+  "page": "https://github.com/JamalOruim/jg-yt-enhancer-releases/releases/tag/v6.8",
   "zip": {
-    "url": "https://github.com/JamalOruim/jg-yt-enhancer-releases/releases/download/v6.7/JG-YouTube-Enhancer-v6.7.zip",
-    "sha256": "76d5a0d4908b76b39373e025192f01c00cea1161d0794de859c2e05f91442ed6",
-    "size": 1595320,
-    "name": "JG-YouTube-Enhancer-v6.7.zip"
+    "url": "https://github.com/JamalOruim/jg-yt-enhancer-releases/releases/download/v6.8/JG-YouTube-Enhancer-v6.8.zip",
+    "sha256": "5514d8d88e0efdd71d6958dea461b438130672250a192d82315cad9cc994f5d6",
+    "size": 1595393,
+    "name": "JG-YouTube-Enhancer-v6.8.zip"
   },
   "changelog": [
+    {
+      "version": "6.8",
+      "date": "2026-12-14",
+      "title": "Correção na atualização manual",
+      "added": [],
+      "changed": [],
+      "removed": [],
+      "fixed": [
+        "\"Atualizar manualmente\" mostrava a palavra \"null\" no topo das instruções"
+      ]
+    },
     {
       "version": "6.7",
       "date": "2026-12-14",

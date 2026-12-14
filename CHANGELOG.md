@@ -1,5 +1,10 @@
 # Histórico de versões
 
+## v6.8 — Correção na atualização manual (2026-12-14)
+
+**Corrigido**
+- "Atualizar manualmente" mostrava a palavra "null" no topo das instruções
+
 ## v6.7 — Host nativo mais confiável (2026-12-14)
 
 **Novo**

@@ -1,5 +1,15 @@
 # Histórico de versões
 
+## v6.9 — Bloqueio de anúncios de verdade (2026-12-16)
+
+**Novo**
+- Bloqueador de anúncios: os anúncios são removidos antes de o vídeo carregar, em vez de serem pulados
+- Também some com anúncios da busca, das sugestões ao lado do vídeo, da página inicial e dos Shorts
+- Aviso "Anúncios bloqueados" quando um vídeo vinha com anúncio
+
+**Alterado**
+- "Pular anúncios" virou "Bloquear anúncios"; se algum anúncio escapar, ele ainda é pulado e acelerado sem som
+
 ## v6.8 — Correção na atualização manual (2026-12-14)
 
 **Corrigido**

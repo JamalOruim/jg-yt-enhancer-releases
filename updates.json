@@ -1,14 +1,29 @@
 {
-  "latest": "6.8",
-  "released": "2026-12-14",
-  "page": "https://github.com/JamalOruim/jg-yt-enhancer-releases/releases/tag/v6.8",
+  "latest": "6.9",
+  "released": "2026-12-16",
+  "page": "https://github.com/JamalOruim/jg-yt-enhancer-releases/releases/tag/v6.9",
   "zip": {
-    "url": "https://github.com/JamalOruim/jg-yt-enhancer-releases/releases/download/v6.8/JG-YouTube-Enhancer-v6.8.zip",
-    "sha256": "5514d8d88e0efdd71d6958dea461b438130672250a192d82315cad9cc994f5d6",
-    "size": 1595393,
-    "name": "JG-YouTube-Enhancer-v6.8.zip"
+    "url": "https://github.com/JamalOruim/jg-yt-enhancer-releases/releases/download/v6.9/JG-YouTube-Enhancer-v6.9.zip",
+    "sha256": "8b2ed222536d858acc4e83d02ec39311aa5cb0def5da6d9ba4a1b71ae6e5bc3b",
+    "size": 1598702,
+    "name": "JG-YouTube-Enhancer-v6.9.zip"
   },
   "changelog": [
+    {
+      "version": "6.9",
+      "date": "2026-12-16",
+      "title": "Bloqueio de anúncios de verdade",
+      "added": [
+        "Bloqueador de anúncios: os anúncios são removidos antes de o vídeo carregar, em vez de serem pulados",
+        "Também some com anúncios da busca, das sugestões ao lado do vídeo, da página inicial e dos Shorts",
+        "Aviso \"Anúncios bloqueados\" quando um vídeo vinha com anúncio"
+      ],
+      "changed": [
+        "\"Pular anúncios\" virou \"Bloquear anúncios\"; se algum anúncio escapar, ele ainda é pulado e acelerado sem som"
+      ],
+      "removed": [],
+      "fixed": []
+    },
     {
       "version": "6.8",
       "date": "2026-12-14",

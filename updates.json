@@ -1,14 +1,30 @@
 {
-  "latest": "6.9",
+  "latest": "6.10",
   "released": "2026-12-16",
-  "page": "https://github.com/JamalOruim/jg-yt-enhancer-releases/releases/tag/v6.9",
+  "page": "https://github.com/JamalOruim/jg-yt-enhancer-releases/releases/tag/v6.10",
   "zip": {
-    "url": "https://github.com/JamalOruim/jg-yt-enhancer-releases/releases/download/v6.9/JG-YouTube-Enhancer-v6.9.zip",
-    "sha256": "8b2ed222536d858acc4e83d02ec39311aa5cb0def5da6d9ba4a1b71ae6e5bc3b",
-    "size": 1598702,
-    "name": "JG-YouTube-Enhancer-v6.9.zip"
+    "url": "https://github.com/JamalOruim/jg-yt-enhancer-releases/releases/download/v6.10/JG-YouTube-Enhancer-v6.10.zip",
+    "sha256": "706897473d63d24f438a4f9a5f3c36f41a9af91a3d7367d49c276033b2772355",
+    "size": 1600836,
+    "name": "JG-YouTube-Enhancer-v6.10.zip"
   },
   "changelog": [
+    {
+      "version": "6.10",
+      "date": "2026-12-16",
+      "title": "Log do bloqueador de anúncios",
+      "added": [
+        "Nova seção \"Anúncios bloqueados\" na aba Player: mostra o que foi removido em cada vídeo (anúncio antes, no meio ou no fim, banners, anúncios sobre o player)",
+        "Contagem da aba inteira, incluindo anúncios tirados da busca, da página inicial e dos Shorts",
+        "Aviso quando o bloqueador ainda não está ativo na aba (precisa recarregar a página)",
+        "Anúncios que escapam do bloqueio aparecem em laranja no log"
+      ],
+      "changed": [
+        "O aviso agora diz quantos anúncios foram bloqueados no vídeo"
+      ],
+      "removed": [],
+      "fixed": []
+    },
     {
       "version": "6.9",
       "date": "2026-12-16",

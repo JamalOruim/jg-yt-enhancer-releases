@@ -3,7 +3,7 @@
 Extensão para Chrome / Edge / Brave que turbina o YouTube: EQ gráfico, downloads com fila (yt-dlp),
 letras sincronizadas, loop A–B, filtros de vídeo, filtro de chat, deslikes e mais.
 
-**Versão atual: 6.9** — [baixar o .zip](https://github.com/JamalOruim/jg-yt-enhancer-releases/releases/download/v6.9/JG-YouTube-Enhancer-v6.9.zip) · [todas as versões](https://github.com/JamalOruim/jg-yt-enhancer-releases/releases)
+**Versão atual: 6.10** — [baixar o .zip](https://github.com/JamalOruim/jg-yt-enhancer-releases/releases/download/v6.10/JG-YouTube-Enhancer-v6.10.zip) · [todas as versões](https://github.com/JamalOruim/jg-yt-enhancer-releases/releases)
 
 ## Instalação (primeira vez)
 
@@ -18,17 +18,18 @@ A extensão verifica sozinha. Quando sair uma versão nova aparece um aviso no Y
 No painel, clique em **Atualizar agora**: ela baixa, confere a integridade e recarrega sozinha.
 Sem o host instalado, use **Atualizar manualmente**: extraia o `.zip` novo por cima da pasta atual e clique em **Já extraí — recarregar**.
 
-## Novidades da 6.9
+## Novidades da 6.10
 
-### v6.9 — Bloqueio de anúncios de verdade (2026-12-16)
+### v6.10 — Log do bloqueador de anúncios (2026-12-16)
 
 **Novo**
-- Bloqueador de anúncios: os anúncios são removidos antes de o vídeo carregar, em vez de serem pulados
-- Também some com anúncios da busca, das sugestões ao lado do vídeo, da página inicial e dos Shorts
-- Aviso "Anúncios bloqueados" quando um vídeo vinha com anúncio
+- Nova seção "Anúncios bloqueados" na aba Player: mostra o que foi removido em cada vídeo (anúncio antes, no meio ou no fim, banners, anúncios sobre o player)
+- Contagem da aba inteira, incluindo anúncios tirados da busca, da página inicial e dos Shorts
+- Aviso quando o bloqueador ainda não está ativo na aba (precisa recarregar a página)
+- Anúncios que escapam do bloqueio aparecem em laranja no log
 
 **Alterado**
-- "Pular anúncios" virou "Bloquear anúncios"; se algum anúncio escapar, ele ainda é pulado e acelerado sem som
+- O aviso agora diz quantos anúncios foram bloqueados no vídeo
 
 [Histórico completo](CHANGELOG.md)
 

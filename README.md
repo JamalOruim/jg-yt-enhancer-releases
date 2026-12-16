@@ -3,7 +3,7 @@
 Extensão para Chrome / Edge / Brave que turbina o YouTube: EQ gráfico, downloads com fila (yt-dlp),
 letras sincronizadas, loop A–B, filtros de vídeo, filtro de chat, deslikes e mais.
 
-**Versão atual: 6.10** — [baixar o .zip](https://github.com/JamalOruim/jg-yt-enhancer-releases/releases/download/v6.10/JG-YouTube-Enhancer-v6.10.zip) · [todas as versões](https://github.com/JamalOruim/jg-yt-enhancer-releases/releases)
+**Versão atual: 6.11** — [baixar o .zip](https://github.com/JamalOruim/jg-yt-enhancer-releases/releases/download/v6.11/JG-YouTube-Enhancer-v6.11.zip) · [todas as versões](https://github.com/JamalOruim/jg-yt-enhancer-releases/releases)
 
 ## Instalação (primeira vez)
 
@@ -18,18 +18,16 @@ A extensão verifica sozinha. Quando sair uma versão nova aparece um aviso no Y
 No painel, clique em **Atualizar agora**: ela baixa, confere a integridade e recarrega sozinha.
 Sem o host instalado, use **Atualizar manualmente**: extraia o `.zip` novo por cima da pasta atual e clique em **Já extraí — recarregar**.
 
-## Novidades da 6.10
+## Novidades da 6.11
 
-### v6.10 — Log do bloqueador de anúncios (2026-12-16)
+### v6.11 — Verificar atualização a qualquer hora (2026-12-16)
 
 **Novo**
-- Nova seção "Anúncios bloqueados" na aba Player: mostra o que foi removido em cada vídeo (anúncio antes, no meio ou no fim, banners, anúncios sobre o player)
-- Contagem da aba inteira, incluindo anúncios tirados da busca, da página inicial e dos Shorts
-- Aviso quando o bloqueador ainda não está ativo na aba (precisa recarregar a página)
-- Anúncios que escapam do bloqueio aparecem em laranja no log
+- Link "Verificar de novo" em Ajustes › Atualizações, sempre visível
 
-**Alterado**
-- O aviso agora diz quantos anúncios foram bloqueados no vídeo
+**Corrigido**
+- Com uma atualização já encontrada, não dava para procurar de novo e a extensão oferecia uma versão antiga (ex.: 6.9 quando a 6.10 já tinha saído)
+- "Ver atualização" e "Atualizar agora" consultam a versão mais nova antes de instalar
 
 [Histórico completo](CHANGELOG.md)
 

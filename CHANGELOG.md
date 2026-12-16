@@ -1,5 +1,14 @@
 # Histórico de versões
 
+## v6.11 — Verificar atualização a qualquer hora (2026-12-16)
+
+**Novo**
+- Link "Verificar de novo" em Ajustes › Atualizações, sempre visível
+
+**Corrigido**
+- Com uma atualização já encontrada, não dava para procurar de novo e a extensão oferecia uma versão antiga (ex.: 6.9 quando a 6.10 já tinha saído)
+- "Ver atualização" e "Atualizar agora" consultam a versão mais nova antes de instalar
+
 ## v6.10 — Log do bloqueador de anúncios (2026-12-16)
 
 **Novo**

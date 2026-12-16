@@ -1,5 +1,16 @@
 # Histórico de versões
 
+## v6.10 — Log do bloqueador de anúncios (2026-12-16)
+
+**Novo**
+- Nova seção "Anúncios bloqueados" na aba Player: mostra o que foi removido em cada vídeo (anúncio antes, no meio ou no fim, banners, anúncios sobre o player)
+- Contagem da aba inteira, incluindo anúncios tirados da busca, da página inicial e dos Shorts
+- Aviso quando o bloqueador ainda não está ativo na aba (precisa recarregar a página)
+- Anúncios que escapam do bloqueio aparecem em laranja no log
+
+**Alterado**
+- O aviso agora diz quantos anúncios foram bloqueados no vídeo
+
 ## v6.9 — Bloqueio de anúncios de verdade (2026-12-16)
 
 **Novo**

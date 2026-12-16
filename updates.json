@@ -1,14 +1,28 @@
 {
-  "latest": "6.10",
+  "latest": "6.11",
   "released": "2026-12-16",
-  "page": "https://github.com/JamalOruim/jg-yt-enhancer-releases/releases/tag/v6.10",
+  "page": "https://github.com/JamalOruim/jg-yt-enhancer-releases/releases/tag/v6.11",
   "zip": {
-    "url": "https://github.com/JamalOruim/jg-yt-enhancer-releases/releases/download/v6.10/JG-YouTube-Enhancer-v6.10.zip",
-    "sha256": "706897473d63d24f438a4f9a5f3c36f41a9af91a3d7367d49c276033b2772355",
-    "size": 1600836,
-    "name": "JG-YouTube-Enhancer-v6.10.zip"
+    "url": "https://github.com/JamalOruim/jg-yt-enhancer-releases/releases/download/v6.11/JG-YouTube-Enhancer-v6.11.zip",
+    "sha256": "ff6ca87222c30b25ea7017907a66bb5bd61611db1e6ed8e386ca201d2c248119",
+    "size": 1601244,
+    "name": "JG-YouTube-Enhancer-v6.11.zip"
   },
   "changelog": [
+    {
+      "version": "6.11",
+      "date": "2026-12-16",
+      "title": "Verificar atualização a qualquer hora",
+      "added": [
+        "Link \"Verificar de novo\" em Ajustes › Atualizações, sempre visível"
+      ],
+      "changed": [],
+      "removed": [],
+      "fixed": [
+        "Com uma atualização já encontrada, não dava para procurar de novo e a extensão oferecia uma versão antiga (ex.: 6.9 quando a 6.10 já tinha saído)",
+        "\"Ver atualização\" e \"Atualizar agora\" consultam a versão mais nova antes de instalar"
+      ]
+    },
     {
       "version": "6.10",
       "date": "2026-12-16",

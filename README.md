@@ -3,7 +3,7 @@
 Extensão para Chrome / Edge / Brave que turbina o YouTube: EQ gráfico, downloads com fila (yt-dlp),
 letras sincronizadas, loop A–B, filtros de vídeo, filtro de chat, deslikes e mais.
 
-**Versão atual: 6.8** — [baixar o .zip](https://github.com/JamalOruim/jg-yt-enhancer-releases/releases/download/v6.8/JG-YouTube-Enhancer-v6.8.zip) · [todas as versões](https://github.com/JamalOruim/jg-yt-enhancer-releases/releases)
+**Versão atual: 6.9** — [baixar o .zip](https://github.com/JamalOruim/jg-yt-enhancer-releases/releases/download/v6.9/JG-YouTube-Enhancer-v6.9.zip) · [todas as versões](https://github.com/JamalOruim/jg-yt-enhancer-releases/releases)
 
 ## Instalação (primeira vez)
 
@@ -18,12 +18,17 @@ A extensão verifica sozinha. Quando sair uma versão nova aparece um aviso no Y
 No painel, clique em **Atualizar agora**: ela baixa, confere a integridade e recarrega sozinha.
 Sem o host instalado, use **Atualizar manualmente**: extraia o `.zip` novo por cima da pasta atual e clique em **Já extraí — recarregar**.
 
-## Novidades da 6.8
+## Novidades da 6.9
 
-### v6.8 — Correção na atualização manual (2026-12-14)
+### v6.9 — Bloqueio de anúncios de verdade (2026-12-16)
 
-**Corrigido**
-- "Atualizar manualmente" mostrava a palavra "null" no topo das instruções
+**Novo**
+- Bloqueador de anúncios: os anúncios são removidos antes de o vídeo carregar, em vez de serem pulados
+- Também some com anúncios da busca, das sugestões ao lado do vídeo, da página inicial e dos Shorts
+- Aviso "Anúncios bloqueados" quando um vídeo vinha com anúncio
+
+**Alterado**
+- "Pular anúncios" virou "Bloquear anúncios"; se algum anúncio escapar, ele ainda é pulado e acelerado sem som
 
 [Histórico completo](CHANGELOG.md)
 

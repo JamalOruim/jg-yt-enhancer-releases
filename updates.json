@@ -1,14 +1,28 @@
 {
-  "latest": "6.11",
+  "latest": "6.12",
   "released": "2026-12-16",
-  "page": "https://github.com/JamalOruim/jg-yt-enhancer-releases/releases/tag/v6.11",
+  "page": "https://github.com/JamalOruim/jg-yt-enhancer-releases/releases/tag/v6.12",
   "zip": {
-    "url": "https://github.com/JamalOruim/jg-yt-enhancer-releases/releases/download/v6.11/JG-YouTube-Enhancer-v6.11.zip",
-    "sha256": "ff6ca87222c30b25ea7017907a66bb5bd61611db1e6ed8e386ca201d2c248119",
-    "size": 1601244,
-    "name": "JG-YouTube-Enhancer-v6.11.zip"
+    "url": "https://github.com/JamalOruim/jg-yt-enhancer-releases/releases/download/v6.12/JG-YouTube-Enhancer-v6.12.zip",
+    "sha256": "28050a9dad008ebf194d54a2c1697b8680f34ad07573c75b2b793c0ad4865e7b",
+    "size": 1602185,
+    "name": "JG-YouTube-Enhancer-v6.12.zip"
   },
   "changelog": [
+    {
+      "version": "6.12",
+      "date": "2026-12-16",
+      "title": "JG nos Shorts",
+      "added": [
+        "Botão JG nos Shorts, no topo da barra lateral (acima do Gostei)",
+        "Deslikes nos Shorts, logo abaixo do Gostei"
+      ],
+      "changed": [
+        "Nome do canal correto no painel ao assistir Shorts"
+      ],
+      "removed": [],
+      "fixed": []
+    },
     {
       "version": "6.11",
       "date": "2026-12-16",

@@ -1,5 +1,14 @@
 # Histórico de versões
 
+## v6.12 — JG nos Shorts (2026-12-16)
+
+**Novo**
+- Botão JG nos Shorts, no topo da barra lateral (acima do Gostei)
+- Deslikes nos Shorts, logo abaixo do Gostei
+
+**Alterado**
+- Nome do canal correto no painel ao assistir Shorts
+
 ## v6.11 — Verificar atualização a qualquer hora (2026-12-16)
 
 **Novo**
